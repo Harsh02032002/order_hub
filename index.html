@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Management - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+<div class="auth-card">
+
+<div class="auth-header">
+<h1>Order Management</h1>
+<p class="subtitle">Login to continue</p>
+</div>
+
+<div class="auth-forms">
+
+<form id="loginForm" class="auth-form active">
+
+<h2>Login</h2>
+
+<div class="form-group">
+<label>Email</label>
+<input type="email" id="loginEmail" placeholder="Enter email">
+<span class="error-message" id="loginEmailError"></span>
+</div>
+
+<div class="form-group">
+<label>Password</label>
+<input type="password" id="loginPassword" placeholder="Enter password">
+<span class="error-message" id="loginPasswordError"></span>
+</div>
+
+<button type="submit" class="btn btn-primary">
+<span class="btn-text">Login</span>
+<span class="btn-loader" style="display:none">
+<span class="spinner"></span>
+</span>
+</button>
+
+<div class="form-footer">
+<p>Don't have account? <a href="#" id="showRegister">Register</a></p>
+</div>
+
+</form>
+
+
+<form id="registerForm" class="auth-form">
+
+<h2>Create Account</h2>
+
+<div class="form-group">
+<label>Name</label>
+<input type="text" id="registerName" placeholder="Enter name">
+<span class="error-message" id="registerNameError"></span>
+</div>
+
+<div class="form-group">
+<label>Email</label>
+<input type="email" id="registerEmail" placeholder="Enter email">
+<span class="error-message" id="registerEmailError"></span>
+</div>
+
+<div class="form-group">
+<label>Password</label>
+<input type="password" id="registerPassword" placeholder="Enter password">
+<span class="error-message" id="registerPasswordError"></span>
+</div>
+
+<div class="form-group">
+<label>Confirm Password</label>
+<input type="password" id="registerConfirmPassword" placeholder="Confirm password">
+<span class="error-message" id="registerConfirmPasswordError"></span>
+</div>
+
+<button type="submit" class="btn btn-primary">
+<span class="btn-text">Register</span>
+<span class="btn-loader" style="display:none">
+<span class="spinner"></span>
+</span>
+</button>
+
+<div class="form-footer">
+<p>Already have account? <a href="#" id="showLogin">Login</a></p>
+</div>
+
+</form>
+
+</div>
+</div>
+</div>
+
+<script src="utils.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>
